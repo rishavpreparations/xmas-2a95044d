@@ -1,0 +1,11 @@
+# This repo is PUBLIC (free GitHub Pages). Only the encrypted index.html may be published.
+# Everything sensitive stays local on this machine and is NEVER committed.
+node_modules/
+.work/
+.staticrypt.json
+src/
+build.mjs
+package.json
+package-lock.json
+tools/
+# the encrypted root index.html IS committed and served.
